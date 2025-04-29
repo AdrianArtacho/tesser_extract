@@ -1,0 +1,168 @@
+{
+	"notes" : [ 		{
+			"note_id" : 1,
+			"pitch" : 36,
+			"start_time" : -2.119743017399268,
+			"duration" : 0.316181995088245,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 2,
+			"pitch" : 37,
+			"start_time" : -1.803536567599068,
+			"duration" : 0.733502695221445,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 3,
+			"pitch" : 38,
+			"start_time" : -1.070009677822178,
+			"duration" : 3.501525557775558,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 4,
+			"pitch" : 39,
+			"start_time" : 2.431540334665335,
+			"duration" : 9.349517409673659,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 5,
+			"pitch" : 40,
+			"start_time" : 11.781081678737928,
+			"duration" : 2.753575070762571,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 6,
+			"pitch" : 41,
+			"start_time" : 14.534680944055944,
+			"duration" : 1.465295121545122,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 7,
+			"pitch" : 42,
+			"start_time" : 16.0,
+			"duration" : 0.159255067848818,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 8,
+			"pitch" : 43,
+			"start_time" : 16.159278742091242,
+			"duration" : 5.717287920412921,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 9,
+			"pitch" : 44,
+			"start_time" : 21.876590336746588,
+			"duration" : 2.535149746087246,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 10,
+			"pitch" : 45,
+			"start_time" : 24.411763757076258,
+			"duration" : 1.608522467116217,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 11,
+			"pitch" : 46,
+			"start_time" : 26.020309898434899,
+			"duration" : 15.32087651931402,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 12,
+			"pitch" : 47,
+			"start_time" : 41.341211392773893,
+			"duration" : 13.050653773310023,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 13,
+			"pitch" : 48,
+			"start_time" : 54.3918904012654,
+			"duration" : 18.651052333083584,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 14,
+			"pitch" : 49,
+			"start_time" : 73.042967449217443,
+			"duration" : 0.119156884781885,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+, 		{
+			"note_id" : 15,
+			"pitch" : 50,
+			"start_time" : 73.162148788711292,
+			"duration" : 64.312886592574088,
+			"velocity" : 100.0,
+			"mute" : 0,
+			"probability" : 1.0,
+			"velocity_deviation" : 0.0,
+			"release_velocity" : 64.0
+		}
+ ]
+}
